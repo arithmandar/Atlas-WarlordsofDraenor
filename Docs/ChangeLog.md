@@ -4,6 +4,10 @@
 
 ## Change Log
 
+## v1.55.00 (Dec. 01, 2026)
+
+- TOC update to support WoW 12.1.7
+
 ### v1.54.01 (Nov. 12, 2026)
 
 - Removed redundant map data that were existing in Classic WoW (Eastern Kingdom and Kalimdor)
